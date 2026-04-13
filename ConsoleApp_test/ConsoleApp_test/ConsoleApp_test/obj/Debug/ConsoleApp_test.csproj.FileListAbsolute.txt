@@ -1,0 +1,14 @@
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\bin\Debug\ConsoleApp_test.exe.config
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\bin\Debug\ConsoleApp_test.exe
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\bin\Debug\ConsoleApp_test.pdb
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.csproj.AssemblyReference.cache
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.csproj.CoreCompileInputs.cache
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.exe
+C:\Users\noora\source\repos\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.pdb
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\bin\Debug\ConsoleApp_test.exe.config
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\bin\Debug\ConsoleApp_test.exe
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\bin\Debug\ConsoleApp_test.pdb
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.csproj.AssemblyReference.cache
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.csproj.CoreCompileInputs.cache
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.exe
+C:\Users\noora\OneDrive\Desktop\ConsoleApp_test\ConsoleApp_test\ConsoleApp_test\obj\Debug\ConsoleApp_test.pdb
